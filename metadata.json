@@ -1,0 +1,5 @@
+{
+  "name": "BelovedSong",
+  "description": "A personalized custom song service allowing users to create, purchase, and listen to custom songs for loved ones.",
+  "requestFramePermissions": []
+}
